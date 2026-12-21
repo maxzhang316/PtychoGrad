@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use PtychoGrad in your research, please cite this software."
+type: software
+title: "PtychoGrad — A PyTorch Framework for Mixed-State Electron Ptychography"
+authors:
+  - family-names: "Zhang"
+    given-names: "Chengyi"
+version: "0.8.5"
+date-released: "2026-12-22"
+license: MIT
+repository-code: "https://github.com/maxzhang316/PtychoGrad"
+url: "https://github.com/maxzhang316/PtychoGrad"
